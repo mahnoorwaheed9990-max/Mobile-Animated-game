@@ -1,0 +1,2 @@
+# Mobile-Animated-game
+MOBILE GAME HAVING 3 SUBGAMES JUST AT ONE PLACE.
